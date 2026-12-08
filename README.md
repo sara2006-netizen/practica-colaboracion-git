@@ -24,3 +24,7 @@ Instrucciones de uso
 3. Realizar los cambios y hacer commit: `git commit -m "docs: mejora en la documentación"`
 4. Subir los cambios: `git push -u origin feature/mejora-companero`
 5. Crear un Pull Request en GitHub.
+
+Requisitos:
+- Windows, MacOS o Linux
+- En móviles Android y iOS: un emulador de la terminal de Linux.
